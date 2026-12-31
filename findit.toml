@@ -1,0 +1,26 @@
+[server]
+host = "127.0.0.1"
+port = 8765
+workers = 1
+[storage]
+root = ".findit"
+schema = 1
+[limits]
+import_files = 20
+file_mib = 10
+batch_mib = 40
+parser_mib = 384
+queue = 8
+search_concurrency = 2
+[retrieval]
+k1 = 1.2
+b = 0.75
+candidates = 100
+rrf_k = 60
+[models]
+embed = "off"
+answer = "off"
+allow_download = false
+[network]
+allow_fetch = false
+allow_cloud = false
