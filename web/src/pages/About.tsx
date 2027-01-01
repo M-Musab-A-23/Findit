@@ -26,7 +26,7 @@ export function About() {
       <span className="row-name"><a className="button button--quiet" href={item.url} {...outside}>{item.name}<span className="visually-hidden"> (opens in a new tab)</span></a></span>
       <span className="row-side">{item.detail}</span></li>)}</ul></div>
     <h2>The project</h2>
-    <p>The code is <a href={REPOSITORY} {...outside}>on GitHub</a>. Findit began as a fork of <a href="https://github.com/Unknown-086/Beluga_Search_Engine" {...outside}>Beluga Search Engine</a>, and the work of its contributors is kept in the project.</p>
+    <p>The code is <a href={REPOSITORY} {...outside}>on GitHub</a>.</p>
   </section>;
 }
 
