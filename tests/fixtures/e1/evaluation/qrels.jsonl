@@ -1,0 +1,22 @@
+{"split":"dev","id":"DQ01","intent":"phrase","query":"\"open plots\"","filters":{},"grades":"D01:2","key":"26\u00b0C at noon"}
+{"split":"dev","id":"DQ02","intent":"paraphrase","query":"Which item keeps power for future use?","filters":{},"grades":"D05:2","key":"portable cell"}
+{"split":"dev","id":"DQ03","intent":"code","query":"`retry_after`","filters":{},"grades":"D03:2","key":"reconnect pause"}
+{"split":"dev","id":"DQ04","intent":"research","query":"How does evaporation cool water?","filters":{},"grades":"D04:2","key":"heat removed during vaporization"}
+{"split":"dev","id":"DQ05","intent":"comparison","query":"Compare noon temperatures in the first study and table.","filters":{"sources":["D01","D02"]},"grades":"D01:2 D02:2","key":"open 26\u00b0C vs shaded 24\u00b0C"}
+{"split":"dev","id":"DQ06","intent":"filter","query":"shaded","filters":{"formats":["csv"]},"grades":"D02:2","key":"24"}
+{"split":"dev","id":"DQ07","intent":"ambiguous","query":"bank","filters":{},"grades":"D06:2 D07:2","key":"clarify river or finance"}
+{"split":"dev","id":"DQ08","intent":"spelling","query":"thermomter","filters":{},"grades":"D08:2","key":"suggest thermometer"}
+{"split":"dev","id":"DQ09","intent":"unanswerable","query":"Who designed the satellite?","filters":{},"grades":"","key":"abstain"}
+{"split":"dev","id":"DQ10","intent":"conflict","query":"What temperature did shaded plots reach at noon?","filters":{},"grades":"D01:2 D02:2 D09:2","key":"conflict 24 vs 25"}
+{"split":"dev","id":"DQ11","intent":"long","query":"\"sealed pouch\"","filters":{},"grades":"D11:2","key":"protects recorder"}
+{"split":"test","id":"TQ01","intent":"phrase","query":"\"east turbine produced\"","filters":{},"grades":"T01:2","key":"18 kWh"}
+{"split":"test","id":"TQ02","intent":"paraphrase","query":"What keeps buildings warmer during cold weather?","filters":{},"grades":"T05:2","key":"insulated walls"}
+{"split":"test","id":"TQ03","intent":"code","query":"`CACHE_MISS`","filters":{},"grades":"T03:2","key":"absent entry"}
+{"split":"test","id":"TQ04","intent":"research","query":"What happens to heat during condensation?","filters":{},"grades":"T04:2","key":"released when vapor becomes liquid"}
+{"split":"test","id":"TQ05","intent":"comparison","query":"Compare sunrise output in the first study and table.","filters":{"sources":["T01","T02"]},"grades":"T01:2 T02:2","key":"east 18, west 12 kWh"}
+{"split":"test","id":"TQ06","intent":"filter","query":"turbine","filters":{"formats":["csv"]},"grades":"T02:2","key":"west 12"}
+{"split":"test","id":"TQ07","intent":"ambiguous","query":"crane","filters":{},"grades":"T06:2 T07:2","key":"clarify lifting machine or bird"}
+{"split":"test","id":"TQ08","intent":"spelling","query":"genrator","filters":{},"grades":"T08:2","key":"suggest generator"}
+{"split":"test","id":"TQ09","intent":"unanswerable","query":"When did the volcano erupt?","filters":{},"grades":"","key":"abstain"}
+{"split":"test","id":"TQ10","intent":"conflict","query":"How much did the east turbine produce at sunrise?","filters":{},"grades":"T01:2 T09:2","key":"conflict 18 vs 16"}
+{"split":"test","id":"TQ11","intent":"long","query":"\"blue panel\"","filters":{},"grades":"T11:2","key":"switch behind panel"}
