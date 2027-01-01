@@ -1,0 +1,2 @@
+# The checksums of these test files depend on their exact bytes.
+/tests/fixtures/e1/** -text
