@@ -3,11 +3,15 @@
   <img alt="Findit" src="docs/images/logo-light.png" width="360">
 </picture>
 
+> [!IMPORTANT]
+> **© 2026 Muhammad Musab Abdullah. All rights reserved.**
+> You can read this code and use the app for free. You may **not** copy, republish or reuse the code or design, or present it as your own work, without written permission. See the [LICENSE](LICENSE).
+
 Findit is a private search app for Windows. It finds a file on your laptop by its name, by one word you remember from inside it, or by what it was about.
 
 ![The search page. A matching file stands up in an open drawer of the cabinet.](docs/images/search.png)
 
-**Contents:** [Why it exists](#why-it-exists) · [Features](#features) · [Privacy](#privacy) · [Install](#install) · [Use it](#use-it) · [Optional parts](#optional-parts) · [How it works](#how-it-works) · [Run it from source](#run-it-from-source) · [Tests](#tests) · [Troubleshooting](#troubleshooting) · [Limits](#limits) · [Origin and credits](#origin-and-credits)
+**Contents:** [Why it exists](#why-it-exists) · [Features](#features) · [Privacy](#privacy) · [Install](#install) · [Use it](#use-it) · [Optional parts](#optional-parts) · [How it works](#how-it-works) · [Run it from source](#run-it-from-source) · [Tests](#tests) · [Troubleshooting](#troubleshooting) · [Limits](#limits) · [Licence](#licence) · [Origin and credits](#origin-and-credits)
 
 ## Why it exists
 
@@ -188,6 +192,18 @@ Stop Findit before the browser test, because both use port 8765. The tests use m
 - Network and removable drives aren't found automatically.
 
 See the [full list](docs/limitations.md).
+
+## Licence
+
+Findit is **not open source**. The code is public so that you can see how it works and check its privacy claims.
+
+| You may | You may not, without written permission |
+| --- | --- |
+| Read the code on GitHub | Copy the code or design into another project |
+| Download and use the app for free | Publish, share or sell the code, or a changed version of it |
+| Build and run it on your own computer to try it | Present it as your own work, in coursework, a portfolio or a job application |
+
+To ask for permission, message me on [LinkedIn](https://linkedin.com/in/muhammadmusababdullah). The full terms are in the [LICENSE](LICENSE). They don't cover the original Beluga files or third-party parts.
 
 ## Origin and credits
 
