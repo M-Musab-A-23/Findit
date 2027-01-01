@@ -4,7 +4,6 @@
 - Search inside added documents matches words only. Its code for search by meaning and for written answers is switched off and was tested only with made-up vectors, not with a real model. Search by meaning over the drawers is separate and does use the real model.
 - Independent human relevance judgments and a broader test collection are still missing. E1 labels are provisional. Its 11-query scores and small-sample latency cannot support a generalization or model quality claim.
 - Isolated parsing uses Ubuntu WSL and bubblewrap on this machine. Five serial tiny text files achieved 2.956 documents/s including process startup, below the ten documents/s hypothesis. Parser isolation stays enabled. No additional parser environment was tested.
-- Baseline Python posting lookup was reproduced. Full original Java/Python HTTP replay remains blocked by incompatible and missing historical prerequisites.
 - The browser journey covers import, fallback, retry, citation focus restoration, evaluation filters, reindex and confirmed deletion. Representative 1440, 768, 390 and 320 px layouts were checked. Full manual screen-reader review and tests of every optional and failing state remain open.
 - An HTTPX adapter deprecation warning from Starlette TestClient appears in backend tests. The current pinned test stack passes with that adapter.
 - Plural matching covers simple English endings only. Phrases, excluded words and backtick code terms stay exact.
