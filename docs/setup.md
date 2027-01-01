@@ -1,6 +1,6 @@
 # Run Findit locally
 
-Use PowerShell in the project folder. Setup was tested on Windows x64 with Python 3.12.10, uv 0.13.16, Node 22.19.0 and npm 11.7.0. It installs the locked Python and npm packages and builds the interface. Adding files under **Documents** also needs Ubuntu in WSL, described below. The original Beluga code has its own tools and is not needed.
+Use PowerShell in the project folder. Setup was tested on Windows x64 with Python 3.12.10, uv 0.13.16, Node 22.19.0 and npm 11.7.0. It installs the locked Python and npm packages and builds the interface. Adding files under **Documents** also needs Ubuntu in WSL, described below.
 
 ```powershell
 .\scripts\setup.ps1
