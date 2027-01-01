@@ -3,11 +3,11 @@
   <img alt="Findit" src="docs/images/logo-light.png" width="360">
 </picture>
 
+Findit is a private search app for Windows. It finds a file on your laptop by its name, by one word you remember from inside it, or by what it was about.
+
 > [!IMPORTANT]
 > **© 2026 Muhammad Musab Abdullah. All rights reserved.**
 > You can read this code and use the app for free. You may **not** copy, republish or reuse the code or design, or present it as your own work, without written permission. See the [LICENSE](LICENSE).
-
-Findit is a private search app for Windows. It finds a file on your laptop by its name, by one word you remember from inside it, or by what it was about.
 
 ![The search page. A matching file stands up in an open drawer of the cabinet.](docs/images/search.png)
 
@@ -21,7 +21,7 @@ It also shows where things are. Every main location on the laptop is a drawer in
 
 ## Features
 
-| | |
+| Feature | What it does |
 | --- | --- |
 | **Search by name** | Part of a name is enough. Matching files rise out of their drawer while you type. |
 | **Search by content** | Finds words inside PDF, Word, PowerPoint, Excel, text, Markdown, CSV and web page files. Each result shows the matching passage with its page, slide, sheet or line. |
@@ -56,7 +56,7 @@ Findit runs on your own computer. There is no account, no tracking and no server
 
 You need 64-bit Windows 10 or 11, and Chrome or Edge.
 
-1. Get `Findit-Setup.exe` from the [Releases](https://github.com/M-Musab-A-23/Findit/releases) page. If there is no release yet, [build it](#build-the-windows-app).
+1. Get `Findit-Setup.exe` from the [Releases](https://github.com/M-Musab-A-23/Findit/releases) page. You can also [build it yourself](#build-the-windows-app).
 2. Run it. It installs for your account only, so it doesn't need an administrator. Choose any folder that isn't in OneDrive.
 3. Open Findit from the desktop or the Start menu and choose **Look through this laptop**.
 
