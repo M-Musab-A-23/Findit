@@ -95,6 +95,13 @@ class Service:
     def staged_files(self):
         return [path for path in (self.settings.runtime / "staging").rglob("*") if path.is_file()]
 
+    def wait_for_cleanup(self, seconds=10):
+        """Private copies are deleted just after a job is marked as finished."""
+        deadline = time.monotonic() + seconds
+        while self.staged_files() and time.monotonic() < deadline:
+            time.sleep(0.05)
+        return self.staged_files()
+
 
 @pytest.fixture
 def service(tmp_path):
@@ -164,7 +171,7 @@ def test_failed_error_write_does_not_block_the_queue(service, monkeypatch):
     service.coordinator.start()
     assert service.wait(stuck)["state"] == "failed"
     assert service.wait(later)["state"] == "succeeded"
-    assert service.staged_files() == []
+    assert service.wait_for_cleanup() == []
 
 
 def test_queued_rebuild_uses_the_index_published_before_it(service):
