@@ -1,0 +1,34 @@
+Copyright (c) 2026 Muhammad Musab Abdullah. All rights reserved.
+
+This notice covers Findit: the files in findit/, web/, scripts/, tests/ and
+docs/, the configuration files and README in the top folder, and the Findit
+name, logo and interface design.
+
+You may:
+  - read the source code on GitHub
+  - download the released Findit app and use it for free
+  - build and run Findit on your own computer to try or evaluate it
+
+Without written permission from the copyright holder, you may not:
+  - copy this code or design, in whole or in part, into another project
+  - publish, share, sell or sublicense this code, or a changed version of it
+  - remove this notice, or present Findit or any part of it as your own work
+  - submit it as coursework, a portfolio project or a job application
+
+Not covered by this notice:
+  - The original Beluga Search Engine code and data in backend/, frontend/,
+    src/ and data/, and its other files. They belong to their original
+    contributors. See https://github.com/Unknown-086/Beluga_Search_Engine
+  - Third-party components and fonts, which keep their own licences. See
+    docs/third-party-notices.md
+
+Nothing here limits the rights that GitHub's Terms of Service give to GitHub
+users, or rights that the law gives you and that cannot be removed.
+
+The software is provided "as is", without warranty of any kind. To the extent
+the law allows, the copyright holder is not liable for any damage that comes
+from using it.
+
+To ask for permission, contact Muhammad Musab Abdullah:
+  https://www.linkedin.com/in/muhammadmusababdullah/
+  https://github.com/M-Musab-A-23
