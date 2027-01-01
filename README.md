@@ -125,7 +125,6 @@ The cabinet is plain HTML and CSS 3D. There is no WebGL, and no font or script i
 | `scripts/` | Setup, start, test and build |
 | `tests/` | Backend tests and their sample files |
 | `docs/` | [Setup](docs/setup.md), [operations](docs/operations.md), [limits](docs/limitations.md) and [third-party notices](docs/third-party-notices.md) |
-| `backend/`, `frontend/`, `src/`, `data/` | The original Beluga project. The Findit app doesn't use it |
 
 ### Local API
 
@@ -203,11 +202,11 @@ Findit is **not open source**. The code is public so that you can see how it wor
 | Download and use the app for free | Publish, share or sell the code, or a changed version of it |
 | Build and run it on your own computer to try it | Present it as your own work, in coursework, a portfolio or a job application |
 
-To ask for permission, message me on [LinkedIn](https://linkedin.com/in/muhammadmusababdullah). The full terms are in the [LICENSE](LICENSE). They don't cover the original Beluga files or third-party parts.
+To ask for permission, message me on [LinkedIn](https://linkedin.com/in/muhammadmusababdullah). The full terms are in the [LICENSE](LICENSE). They don't cover third-party parts.
 
 ## Origin and credits
 
-Findit started from [Beluga Search Engine](https://github.com/Unknown-086/Beluga_Search_Engine), a course project that searched prepared news and Reddit data sets with Python and Java. That code is kept in `backend/`, `frontend/`, `src/` and `data/` with its commit history, and belongs to its original contributors. The Findit app was written separately and uses neither that code nor those data sets.
+Findit began as a fork of [Beluga Search Engine](https://github.com/Unknown-086/Beluga_Search_Engine), a course project. It was then written from scratch, and none of Beluga's code or data is in this repository.
 
 The fonts are Bricolage Grotesque and Atkinson Hyperlegible Next. All third-party parts are listed in the [notices](docs/third-party-notices.md).
 
