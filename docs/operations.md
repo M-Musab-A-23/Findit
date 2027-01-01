@@ -1,6 +1,6 @@
 # Local operations
 
-- Service data lives under .findit on the project's local drive. Windows setup verifies an owner-only root ACL and the service holds one exclusive process lease. No state from Beluga's data tree is consumed by the application.
+- Service data lives under .findit on the project's local drive. Windows setup verifies an owner-only root ACL and the service holds one exclusive process lease.
 - Ingestion copies selected inputs. Search uses immutable active generations and bounded readers. Cancellation, preparation failure or interrupted publication leave the previous active pointer. A job left running by a failed write is closed as failed before the next job starts, so it cannot hold up the queue. Startup recovery handles interrupted jobs, uncommitted generation directories and private staging copies that no waiting job needs. Check Jobs for terminal status and reselect failed files to retry.
 - Collection and document deletion revoke access before asynchronous purge. Close active searches for files pending deletion. Retired generations that contain revoked content are removed once readers release their leases. Each collection keeps its active index and one previous version. Older versions are deleted once readers release them. The stage and catalog tests use only synthetic data.
 - One unreadable file, or one with more than 20,000 sections, fails on its own and the rest of its batch is imported. While another write holds the catalog, requests return a retryable 503 with the code catalog_busy.
@@ -16,4 +16,4 @@
 
 ## Evidence
 
-See [limitations](limitations.md) for what was tested. The original Beluga source, sample data and Git history are unchanged.
+See [limitations](limitations.md) for what was tested.
